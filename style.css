@@ -1,0 +1,27 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(140deg, #e8f5ee 0%, #f4f7fa 55%, #eaf0f8 100%);
+    color: #24332c;
+}
+
+.registration-card {
+    margin-top: 1rem;
+    border: 0;
+    border-radius: 1rem;
+}
+
+.sport-icon {
+    display: inline-flex;
+    width: 3.5rem;
+    height: 3.5rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e2f3e9;
+    font-size: 1.75rem;
+}
+
+.form-control,
+.form-select {
+    min-height: 2.9rem;
+}
